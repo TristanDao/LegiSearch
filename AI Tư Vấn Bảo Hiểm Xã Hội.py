@@ -25,8 +25,9 @@ def get_base64_of_bin_file(bin_file: str) -> str:
 st.set_page_config(page_title="AI TƯ VẤN BẢO HIỂM XÃ HỘI VIỆT NAM", page_icon=":robot_face:")
 
 # Load images
-BG_PATH = Path(r"D:\UIT\AI\LegiSearch\Source\LawAI.jpg")
-LOGO_PATH = Path(r"D:\UIT\AI\LegiSearch\Source\BHXHlogo.jpeg")
+BASE_DIR = Path(__file__).resolve().parent
+BG_PATH = BASE_DIR / "Source" / "LawAI.jpg"
+LOGO_PATH = BASE_DIR / "Source" / "BHXHlogo.jpeg"
 bg_b64 = get_base64_of_bin_file(BG_PATH)
 logo_b64 = get_base64_of_bin_file(LOGO_PATH)
 

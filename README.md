@@ -2,6 +2,10 @@
 
 Hệ thống tra cứu văn bản pháp luật thông minh với khả năng tìm kiếm từ khóa và tìm kiếm ngữ nghĩa (semantic search), được xây dựng bằng Streamlit.
 
+## 📸 Giao diện Demo
+
+![LegiSearch Streamlit UI](docs/images/ui_home.png)
+
 ## 📋 Mục lục
 
 - [Giới thiệu](#giới-thiệu)
